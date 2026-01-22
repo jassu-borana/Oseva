@@ -1,0 +1,265 @@
+/* NagarSeva - Civic Complaint App Design System */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary - Deep Government Blue */
+    --primary: 215 80% 25%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Warm Orange for CTAs/Urgent */
+    --secondary: 25 95% 53%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Background - Clean light grays */
+    --background: 210 20% 98%;
+    --foreground: 220 30% 15%;
+    
+    /* Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+    
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+    
+    /* Muted */
+    --muted: 210 15% 93%;
+    --muted-foreground: 220 10% 45%;
+    
+    /* Accent - Teal for success */
+    --accent: 170 60% 45%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Status Colors */
+    --success: 150 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 95% 50%;
+    --warning-foreground: 0 0% 10%;
+    --urgent: 0 75% 55%;
+    --urgent-foreground: 0 0% 100%;
+    
+    /* Destructive */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Border & Input */
+    --border: 210 15% 88%;
+    --input: 210 15% 88%;
+    --ring: 215 80% 25%;
+    
+    --radius: 0.75rem;
+    
+    /* Sector Colors */
+    --sector-police: 220 80% 45%;
+    --sector-water: 200 80% 50%;
+    --sector-electricity: 45 100% 50%;
+    --sector-municipal: 280 60% 50%;
+    --sector-road: 20 80% 50%;
+    --sector-health: 0 70% 50%;
+    --sector-fire: 10 90% 50%;
+    --sector-circuit: 260 60% 55%;
+    --sector-panchayat: 140 60% 40%;
+    --sector-education: 190 70% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(215 80% 25%) 0%, hsl(215 70% 35%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(215 80% 25%) 0%, hsl(215 60% 40%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 20% 97%) 100%);
+    --gradient-urgent: linear-gradient(135deg, hsl(0 75% 55%) 0%, hsl(25 95% 53%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 3px hsl(220 30% 15% / 0.08);
+    --shadow-md: 0 4px 12px hsl(220 30% 15% / 0.12);
+    --shadow-lg: 0 8px 24px hsl(220 30% 15% / 0.16);
+    --shadow-glow: 0 0 20px hsl(215 80% 25% / 0.3);
+    
+    /* Sidebar */
+    --sidebar-background: 215 80% 25%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 215 80% 25%;
+    --sidebar-accent: 215 70% 35%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 215 60% 40%;
+    --sidebar-ring: 25 95% 53%;
+  }
+
+  .dark {
+    --primary: 215 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 25 95% 55%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --background: 220 25% 8%;
+    --foreground: 210 20% 95%;
+    
+    --card: 220 25% 12%;
+    --card-foreground: 210 20% 95%;
+    
+    --popover: 220 25% 12%;
+    --popover-foreground: 210 20% 95%;
+    
+    --muted: 220 20% 18%;
+    --muted-foreground: 210 15% 60%;
+    
+    --accent: 170 60% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    --success: 150 60% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 95% 55%;
+    --warning-foreground: 0 0% 10%;
+    --urgent: 0 75% 60%;
+    --urgent-foreground: 0 0% 100%;
+    
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 215 70% 55%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(215 70% 45%) 0%, hsl(215 60% 55%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(220 25% 8%) 0%, hsl(215 50% 20%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(220 25% 12%) 0%, hsl(220 25% 10%) 100%);
+    
+    --shadow-sm: 0 1px 3px hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 12px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 8px 24px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 20px hsl(215 70% 55% / 0.3);
+    
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 215 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 220 20% 22%;
+    --sidebar-ring: 25 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', system-ui, sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .nav-glass {
+    @apply backdrop-blur-xl bg-primary/95 border-b border-primary/20;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+  
+  .status-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .status-pending {
+    @apply bg-warning/15 text-warning border border-warning/30;
+  }
+  
+  .status-in-progress {
+    @apply bg-primary/15 text-primary border border-primary/30;
+  }
+  
+  .status-escalated {
+    @apply bg-urgent/15 text-urgent border border-urgent/30;
+  }
+  
+  .status-resolved {
+    @apply bg-success/15 text-success border border-success/30;
+  }
+  
+  .sector-chip {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium;
+  }
+  
+  .fab-button {
+    @apply fixed bottom-6 right-6 w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110;
+  }
+  
+  .pulse-urgent {
+    animation: pulse-urgent 2s infinite;
+  }
+  
+  @keyframes pulse-urgent {
+    0%, 100% { 
+      box-shadow: 0 0 0 0 hsl(var(--urgent) / 0.5);
+    }
+    50% { 
+      box-shadow: 0 0 0 12px hsl(var(--urgent) / 0);
+    }
+  }
+  
+  .slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.3s ease-out forwards;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes fadeSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(16px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+}

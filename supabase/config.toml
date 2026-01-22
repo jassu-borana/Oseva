@@ -1,0 +1,16 @@
+project_id = "aaarnhckkazlbcjbkjfx"
+
+[functions.auto-escalate]
+verify_jwt = false
+
+[functions.analyze-image]
+verify_jwt = false
+
+[functions.get-statistics]
+verify_jwt = false
+
+[functions.get-complaint-details]
+verify_jwt = false
+
+[functions.update-complaint-status]
+verify_jwt = true
